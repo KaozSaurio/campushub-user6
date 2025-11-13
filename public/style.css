@@ -1,0 +1,11 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: #0f0c29; color: white; display: flex; justify-content: center; padding: 2rem; }
+.container { background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 20px; width: 100%; max-width: 500px; }
+h1 { text-align: center; margin-bottom: 1.5rem; }
+.form { display: flex; flex-direction: column; gap: 1rem; }
+input, button { padding: 0.8rem; border-radius: 10px; border: none; font-size: 1rem; }
+input { background: rgba(255,255,255,0.2); color: white; }
+button { background: #00d4ff; font-weight: bold; cursor: pointer; }
+button:hover { background: #00a8cc; }
+#resultado, #kpi { margin-top: 1rem; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 10px; }
+.kpi-btn { margin-top: 1rem; background: #4ade80; }
